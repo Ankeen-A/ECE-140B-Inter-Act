@@ -1,4 +1,4 @@
-# ECE140B Team Project: RUFF RIDERS  inter-act
+# ECE140B Team Project: RUFF RIDERS  Inter-Act
 **The goal of this project is to make a physical device that the public can interact with via donations or votes.**
 
 ## Challenges
