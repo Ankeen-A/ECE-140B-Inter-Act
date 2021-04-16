@@ -17,12 +17,12 @@
 - **Christian Bissett**
     - PID: A15345034
     - Email: cbissett@ucsd.edu
-    - Personal Profile: ???
+    - Personal Profile: cjb_diode
 
 ### GOAL
 1. Make a physical device that the public can interact with via donations or votes.
-2. blah blah
-3. blah blah
+
+
 
 ### Challenges & Features
 1. Challenges
