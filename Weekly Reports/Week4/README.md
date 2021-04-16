@@ -1,1 +1,11 @@
-# WEEK 4 Report
+# WeeK 4 Report
+
+## Iri-Kumi Video Link:
+
+### Jun's Tasks
+
+### Kim's Tasks
+
+### Christian's Tasks
+
+### Ankeen's Tasks

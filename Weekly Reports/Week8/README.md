@@ -1,1 +1,11 @@
-# WEEK 8 Report
+# WeeK 8 Report
+
+## Iri-Kumi Video Link:
+
+### Jun's Tasks
+
+### Kim's Tasks
+
+### Christian's Tasks
+
+### Ankeen's Tasks
